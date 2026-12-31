@@ -818,5 +818,10 @@
     "date": "2026-12-30",
     "closingOilPrice": 86.12,
     "dailyAccumulatedCost": 373272000.0000001
+  },
+  {
+    "date": "2026-12-31",
+    "closingOilPrice": 87.27,
+    "dailyAccumulatedCost": 396961999.99999994
   }
 ]
